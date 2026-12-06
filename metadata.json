@@ -1,0 +1,6 @@
+{
+  "name": "Hyderabad — The Old City",
+  "description": "A free-roam 3D open-world exploration game recreating 1 km × 1 km of Hyderabad's Old City centered on Charminar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
